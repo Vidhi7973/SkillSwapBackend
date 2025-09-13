@@ -1,0 +1,16 @@
+node_modules/
+.env
+# System
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs
+logs
+*.log
+
+
+# Builds
+dist/
+build/
